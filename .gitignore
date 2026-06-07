@@ -1,0 +1,4 @@
+.env
+history.json
+cache.json
+__debug_*

@@ -1,0 +1,17 @@
+// Project-local debug tasks
+//
+// For more documentation on how to configure debug tasks,
+// see: https://zed.dev/docs/debugger
+[
+  {
+    "adapter": "Delve",
+    "label": "main.go (Delve)",
+    "request": "launch",
+    "mode": "debug",
+    "program": "main.go",
+    "cwd": "/home/walterespejo/Proyects/golang/currency-converter",
+    "args": ["convert", "--from", "USD", "--to", "BOB", "--amount", "1234"],
+    "env": {},
+    "stopOnEntry": false,
+  },
+]
